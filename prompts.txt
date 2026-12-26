@@ -1,0 +1,35 @@
+AI PROMPTS DOCUMENTATION
+Project: Saffron Courtyard (Restaurant Menu & Information Portal)
+AI tool used: Claude
+
+Prompting techniques: role, context, clear task, constraints, output format.
+
+----------------------------------------------------------------------
+PROMPT 1 - Brand identity
+"Act as a brand designer. Create a name, tagline and 3-colour palette for a
+fictional family-run Pakistani restaurant. The tone must be warm and simple.
+Return: Name, Tagline, Colours (hex codes)."
+Output used:
+Name: Saffron Courtyard
+Tagline: Home-style Pakistani cooking, fresh from the tandoor to your table.
+Colours: #5B1A18, #B4532A, #E3A72F
+
+PROMPT 2 - Headings and body content
+"Act as a website copywriter. For Saffron Courtyard, write headings for
+About, Menu, Visit and Contact sections, plus an About paragraph of about
+60 words. Use simple English and avoid exaggerated claims."
+Output used:
+About Us / Our Menu / Visit Us / Contact Us, and the About paragraph in index.html.
+
+PROMPT 3 - Product descriptions
+"Write 6 menu items (2 main course, 2 BBQ, 2 desserts or drinks). Give each
+a name, a description under 12 words and a price in Pakistani rupees."
+Output used:
+The six menu cards in index.html.
+
+PROMPT 4 - Contact information
+"Create sample contact details for a fictional restaurant: address, phone,
+email and opening hours. Mark them clearly as demo data and use a reserved
+.example email domain."
+Output used:
+The 'Visit Us' table in index.html.

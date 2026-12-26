@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Saffron Courtyard | Menu and Information</title>
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- INTERNAL CSS: styles used only on this page -->
+  <style>
+    .hero {
+      background: linear-gradient(135deg, #5b1a18, #b4532a);
+      color: #fff8ee;
+      text-align: center;
+      padding: 80px 20px;
+      border-bottom: 6px solid #e3a72f;
+    }
+    .hero h1 { font-size: 2.8rem; margin: 0 0 12px; letter-spacing: 1px; }
+    .hero p  { max-width: 600px; margin: 0 auto 24px; font-style: italic; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <a href="#home" class="logo">Saffron Courtyard</a>
+    <button id="menu-toggle" type="button" aria-expanded="false">Menu &#9776;</button>
+    <nav id="nav">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#menu">Our Menu</a>
+      <a href="#info">Visit Us</a>
+      <a href="#contact">Contact</a>
+      <button id="theme-toggle" type="button">Dark mode</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <h1>Saffron Courtyard</h1>
+      <p>Home-style Pakistani cooking, fresh from the tandoor to your table.</p>
+      <a href="#menu" class="btn">View Menu</a>
+    </section>
+
+    <section id="about">
+      <h2>About Us</h2>
+      <!-- INLINE CSS: one element styled directly -->
+      <p style="color: #b4532a; font-weight: bold; text-align: center; font-size: 1.2rem;">
+        Slow cooked, freshly spiced, and shared like family.
+      </p>
+      <p>Saffron Courtyard is a family restaurant built around one idea: good food takes time.
+         We grind our spices every morning, bake our naan to order and simmer our karahi
+         over a steady flame. Whether it is a quick lunch or a family dinner, there is a
+         seat for you in our courtyard.</p>
+    </section>
+
+    <section id="menu">
+      <h2>Our Menu</h2>
+      <div class="filters">
+        <button type="button" class="filter active" data-filter="all">All</button>
+        <button type="button" class="filter" data-filter="main">Main Course</button>
+        <button type="button" class="filter" data-filter="bbq">BBQ</button>
+        <button type="button" class="filter" data-filter="sweet">Desserts and Drinks</button>
+      </div>
+      <p id="count" class="count" aria-live="polite"></p>
+      <div class="cards">
+        <article class="card" data-category="main"><h3>Chicken Karahi</h3><p>Chicken tossed with tomatoes, ginger and green chilli.</p><span>Rs. 1,450</span></article>
+        <article class="card" data-category="main"><h3>Mutton Biryani</h3><p>Layered basmati rice with tender mutton and saffron.</p><span>Rs. 750</span></article>
+        <article class="card" data-category="bbq"><h3>Seekh Kebab</h3><p>Minced beef skewers grilled over charcoal.</p><span>Rs. 620</span></article>
+        <article class="card" data-category="bbq"><h3>Chicken Tikka</h3><p>Yoghurt marinated leg piece with smoky edges.</p><span>Rs. 480</span></article>
+        <article class="card" data-category="sweet"><h3>Gulab Jamun</h3><p>Warm milk dumplings in cardamom syrup.</p><span>Rs. 300</span></article>
+        <article class="card" data-category="sweet"><h3>Mint Lemonade</h3><p>Fresh mint, lemon and a pinch of black salt.</p><span>Rs. 250</span></article>
+      </div>
+    </section>
+
+    <section id="info">
+      <h2>Visit Us</h2>
+      <table>
+        <tr><th>Address</th><td>12 Garden Road, Sample Town (demo address)</td></tr>
+        <tr><th>Phone</th><td>0300-0000000 (demo number)</td></tr>
+        <tr><th>Email</th><td>hello@saffroncourtyard.example</td></tr>
+        <tr><th>Hours</th><td>Daily, 12:00 PM to 11:00 PM</td></tr>
+      </table>
+    </section>
+
+    <section id="contact">
+      <h2>Contact Us</h2>
+      <form id="contact-form" novalidate>
+        <label for="name">Full name</label>
+        <input type="text" id="name" name="name">
+        <small class="error" id="name-error"></small>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email">
+        <small class="error" id="email-error"></small>
+
+        <label for="phone">Phone (11 digits)</label>
+        <input type="tel" id="phone" name="phone" placeholder="03001234567">
+        <small class="error" id="phone-error"></small>
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="4"></textarea>
+        <small class="error" id="message-error"></small>
+
+        <button type="submit" class="btn">Send Message</button>
+        <p id="success" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="year"></span> Saffron Courtyard. A student project with a fictional restaurant.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
